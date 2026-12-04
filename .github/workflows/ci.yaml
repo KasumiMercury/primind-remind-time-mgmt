@@ -83,7 +83,7 @@ jobs:
             env: -e GCLOUD_PROJECT_ID=ci -e PUBSUB_EMULATOR_HOST=localhost:8085
     services:
       postgres:
-        image: postgres:18
+        image: postgres:19
         env:
           POSTGRES_USER: primind_user
           POSTGRES_PASSWORD: primind_password
